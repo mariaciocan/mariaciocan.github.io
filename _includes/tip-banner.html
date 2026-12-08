@@ -1,0 +1,13 @@
+{% assign tip_url = include.url | default: site.tip_url %}
+{% if tip_url and tip_url != "" %}
+<aside class="tip-banner" aria-label="Support the blog">
+  <a class="tip-banner-link" href="{{ tip_url }}" target="_blank" rel="noopener">
+    <span class="tip-banner-icon" aria-hidden="true">☕</span>
+    <span class="tip-banner-text">
+      <strong>{{ include.title | default: "Buy me a coffee" }}</strong>
+      <span>{{ include.subtitle | default: "Leave a little tip through StreamElements" }}</span>
+    </span>
+    <span class="tip-banner-cta">Send a tip &rarr;</span>
+  </a>
+</aside>
+{% endif %}
