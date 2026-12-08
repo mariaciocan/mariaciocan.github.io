@@ -1,6 +1,7 @@
 ---
 preview_image: /docs/assets/pictures/2026-11-15/IMG_0480.jpeg
 preview_image_alt: Maria smiling at the chess board before a game
+preview_image_position: top
 ---
 
 # My top five pieces of advice to get better at chess
