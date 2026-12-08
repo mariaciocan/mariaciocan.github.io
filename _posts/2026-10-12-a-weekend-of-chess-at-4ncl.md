@@ -1,6 +1,7 @@
 ---
 preview_image: /docs/assets/pictures/2026-10-12/IMG_8957.jpeg
 preview_image_alt: Young players taking part in a chess tournament
+preview_image_position: top
 ---
 
 # A weekend of chess: 4NCL starts again
