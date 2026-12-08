@@ -9,7 +9,7 @@ layout: home
 
 <h1 id="intro-title">About Me 🐝</h1>
 
-I'm **Maria**, a 25-year-old chess player, bookworm, and animal lover based in London 🇬🇧
+I'm **Maria**, a 25-year-old software engineer, chess player, bookworm, and animal lover based in London 🇬🇧
 
 By day, I work in tech. By night, or realistically speaking, after work, I love the challenge of a good game of chess.
 
