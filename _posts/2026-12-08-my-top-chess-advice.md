@@ -74,7 +74,6 @@ When I talk about calculation skills, I actually mean two things. First, there's
 Forcing moves are moves that — guess what — *force* your opponent to have a specific response. A check is the most forcing kind of move, because your opponent is obliged by the rules to get out of check. Then we have mate threats, captures and attacks, from most forcing to least forcing. A mate threat is most likely forcing your opponent to guard the mate one way or another, but they could still check you. A capture is probably requiring your opponent to take their material back, unless they're sacrificing or doing a more forcing move themselves. Lastly we have an attack that is probably making your opponent want to move their piece out of danger or defend it, but they could still choose to ignore it and do something more forcing in some situations.
 
 We use this list of forcing moves as a way to establish candidate moves in a position. When you're solving tactics, the starting move will most likely fall into one of these four categories, and therefore it makes sense to start calculating by starting with checks, then following with mate threats if the checks didn't show anything promising and so on.
-</details>
 
 Let me exemplify this method on a tactic:
 
@@ -87,6 +86,7 @@ Regardless of whether Rook takes d4 gave you a hint or not, we move on to attack
 This method might seem a bit long, but the good news is that the more you practice, the more you will just go through it without realising it. Your brain will be trained to know what to look for. You will also start recognising patterns. For example, I would call the exercise we just looked at a "remove the defender" kind of exercise. We saw a piece that was attacked once and defended once, and searched for a way to distract the defender. You can find out more about puzzle themes on Lichess, [here](https://lichess.org/training/themes).
 
 So when you're calculating, you're looking at a position, you consider a check, then their response, then another forcing move for you, and so on and so forth, as accurately and far ahead as you can and need. This is obviously a very useful skill, because chess is all about planning ahead.
+</details>
 
 But there's a second, subtler aspect to the skill of calculation as well, one that I have seen less mentioned. And that is **pattern recognition**. In reality, in the position from above, I didn't really "verbalise" the calculation process of finding Black's move g5. My brain just showed it to me, because it recognised the pattern, without me telling it to look for a tactic. Think about reading — when you point your eyes at text, you don't command your brain to read, it just does it. Whereas when you were learning how to read, you needed to make a conscious effort to recognise the letters and put them all together. This is what I mean by pattern recognition. Your brain picks up on more and more tactical ideas in the background, while you're thinking about strategy and pawn structures, if you train it to. I started playing chess as a kid and throughout my childhood I must have solved thousands of puzzles. And there are now many tactical patterns that I can just trust my brain to handle in the background in most situations.
 
@@ -135,3 +135,8 @@ Your goal is not to play perfectly, or find the fastest way to win. Your goal is
 If you made it to the end of this article, congratulations! You are already on track to become a better chess player, because it shows you are truly committed to the mission 😎 Oh, and if you liked this article and want to show your appreciation, you can buy me a coffee, safely and optionally anonymously, using the button below:
 
 {% include tip-banner.html %}
+
+If you enjoyed my style of explaining, you can catch me live on Twitch or follow my game analysis on YouTube. I'm currently covering the [World Chess Championship](https://youtube.com/playlist?list=PLROCyE28s1FI&si=WlswCRnAN3xqp8cn)!
+
+<a href="https://www.twitch.tv/blitzingmaria" title="Twitch"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"></a>
+<a href="https://www.youtube.com/@Maria-qdreamer" title="YouTube"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
