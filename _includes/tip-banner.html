@@ -1,5 +1,5 @@
 {% assign tip_url = include.url | default: site.tip_url %}
-{% if tip_url %}
+{% if tip_url and tip_url != "" %}
 <aside class="tip-banner" aria-label="Support the blog">
   <a class="tip-banner-link" href="{{ tip_url }}" target="_blank" rel="noopener">
     <span class="tip-banner-icon" aria-hidden="true">☕</span>

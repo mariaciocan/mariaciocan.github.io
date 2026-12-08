@@ -64,7 +64,7 @@ To end a post with the tip button, use:
 {% raw %}{% include tip-banner.html %}{% endraw %}
 ```
 
-It links to `tip_url` in `_config.yml` (the StreamElements tip page). You can pass optional `title`, `subtitle`, or `url` parameters.
+It links to `tip_url` in `_config.yml` (the StreamElements tip page). You can pass optional `title`, `subtitle`, or `url` parameters. If `tip_url` is empty, the banner is hidden. Never guess or look up a payment link. Only use one that Maria has given you.
 
 ## Verify
 

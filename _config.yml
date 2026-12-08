@@ -16,7 +16,9 @@ youtube_username: "@Maria-qdreamer"
 #googleplus_username: +username
 
 # Tip page used by {% include tip-banner.html %} at the end of posts.
-tip_url: "https://streamelements.com/blitzingmaria/tip"
+# TODO: paste your StreamElements tip link here (StreamElements dashboard > Revenue > Tipping settings).
+# The banner stays hidden until this is filled in.
+tip_url: ""
 
 # Default settings for chess replay boards. See setup.md before changing them.
 # Restart the local Jekyll preview after editing this file.
