@@ -6,6 +6,7 @@
       class="post-feed-image"
       src="{{ feed_post.preview_image | relative_url }}"
       alt="{{ feed_post.preview_image_alt | default: feed_post.title | escape }}"
+      {% if feed_post.preview_image_position %}style="object-position: center {{ feed_post.preview_image_position | escape }};"{% endif %}
       width="240"
       height="160"
       loading="lazy"
