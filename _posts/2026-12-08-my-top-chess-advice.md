@@ -33,7 +33,7 @@ Have a look at your last 10 games. If you can honestly say that in none of those
 
 If after each of your opponent's moves, you check what they're attacking, and before every move you play, you double check the square you're going to, your brain will eventually pick up this behaviour as a reflex. And if you do this for your pieces, you will start doing it for your opponent's as well, making you more likely to notice when they blunder and punish them.
 
-You should be able to play game after game in which you don't miss any attacks from your opponent, and you don't hang any of your pieces. Make it an objective to achieve this at least five games in a row, on separate occasions. It doesn't matter if you lose those games that you play while targeting this objective. Once you fix the one-move mistake, a sea of improvement possibilities opens up in front of you, part of it discussed in my next points.
+You should be able to play game after game in which you don't miss any attacks from your opponent, and you don't hang any of your pieces. Make it an objective to achieve this at least five games in a row, on separate occasions. It doesn't matter if you lose those games that you play while targeting this objective. Once you fix the one-move mistake, a sea of improvement possibilities opens up in front of you.
 
 ### 3. Solving puzzles works, be patient!
 
