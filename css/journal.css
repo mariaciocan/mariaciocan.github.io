@@ -119,6 +119,30 @@ hr { border: 0; border-top: 1px solid var(--journal-line); margin: 36px 0; }
 .post-content .post-feed-title { font-size: 25px; margin: 0 0 14px; }
 .post-content .post-feed-date { margin-bottom: 12px; }
 .post-content .post-feed-excerpt { margin-bottom: 18px; }
+.tip-banner { margin: 40px 0; font-family: system-ui, sans-serif; }
+.post-content .tip-banner-link,
+.post-content .tip-banner-link:visited {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px;
+  background: var(--journal-tint);
+  border: 2px dashed var(--journal-accent);
+  border-radius: 20px;
+  color: var(--journal-ink);
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.post-content .tip-banner-link:hover,
+.post-content .tip-banner-link:focus-visible {
+  color: var(--journal-ink);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(67, 90, 60, .18);
+}
+.tip-banner-icon { font-size: 40px; line-height: 1; }
+.tip-banner-text { display: flex; flex: 1; flex-direction: column; gap: 2px; color: var(--journal-muted); font-size: 15px; line-height: 1.5; }
+.tip-banner-text strong { color: var(--journal-ink); font-family: Georgia, "Times New Roman", serif; font-size: 22px; }
+.tip-banner-cta { flex-shrink: 0; padding: 10px 20px; border-radius: 999px; background: var(--journal-accent); color: #fff; font-size: 15px; font-weight: 600; }
 .post_navi { font-family: system-ui, sans-serif; font-size: 14px; line-height: 1.5; }
 .star-rating .star.empty, .star-rating .star.half { color: #757575; }
 .share-links { margin-bottom: 24px; }
@@ -137,6 +161,8 @@ hr { border: 0; border-top: 1px solid var(--journal-line); margin: 36px 0; }
 @media (max-width: 520px) {
   .wrapper { padding-left: 20px; padding-right: 20px; }
   .journal-header { align-items: flex-start; flex-direction: column; gap: 12px; padding-top: 22px; padding-bottom: 22px; }
+  .post-content .tip-banner-link { flex-wrap: wrap; }
+  .tip-banner-cta { width: 100%; text-align: center; }
   .site-title { font-size: 22px; }
   .home-intro { grid-template-columns: 1fr; gap: 24px; padding: 36px 0; }
   .home-intro h1 { font-size: 42px; }
